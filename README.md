@@ -28,7 +28,7 @@ Secinājums: Visbīstamākā ievade ir burta ievadīšana skaitļa vietā (abc),
 3
 2
 
-// dod veselās skaitli
+// dod veselo skaitli
 % atrod un atgriež atlikumu, kas paliek pāri pēc dalīšanas
 ** skaitļa aprēķināšana pakāpē.
 
@@ -43,3 +43,15 @@ Secinājums: Visbīstamākā ievade ir burta ievadīšana skaitļa vietā (abc),
 3. uzd
 Labs mainīgā vārds ir svarīgāks par komentāru tāpēc, ka pašaprakstošs kods pats pasaka savu jēgu, savukārt komentāri var būt neprecīzi ja kaut kas tiek mainīts.
 Mans klasesbiedrs īsti nesaprsta kas ir tas atlikums tādēl es nomainiju nosaukumu no atlikums uz atlikušais_hp.
+
+
+
+parbaides darbs.
+
+
+## Piezīmes
+
+## Skaitļu duelītis
+lai palaistu atver termināli un ieraksti `python 26.py`
+formula ir `atlikusais_hp = speks + (veiksme / 2) - 10` (tā apvieno spēku un veiksmes koeficientu, lai noteiktu dueļa rezultātu)
+ Mans galds ir sakārtots, kkresls varētu būt zemāks, un dators vienmer ir pa augstu bet es nekad to nemainu.
