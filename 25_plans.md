@@ -1,15 +1,26 @@
 # Ievade
-1.spēlētājam pajaitā ievadīt savu minēto skaitli no 1 līdz 10.
+1. Programma pajautā spēlētājam viņa varoņa vārdu
+2. sākotnējo HP(dzīvību)
+3. Atlikušais HP
 
 # Apstrāde
-2. spēle iedomājas nejauši izvēlētu skaitli no 1 līdz 10.
-3. spēle salīdzina spēlētāja ievadīto skaitli ar nejaušo skaitli.
+4. Spēle aprēķinās spēlētāja atlikušo HP
 
 # Izvade
-4. Ja skaitļi sakrīt, spēle ekrānā izvada vārdu UZVARA.
-5. Ja skaitļi nesakrīt, programma ekrānā izvada vārdu NEPAREIZI
+5. Spēlētājs redzēr teikumu- Tev ir palicis .... HP
 
-mainīgā vārds  datu tips   ko glabā
+mainīgā vārds | datu tips |  ko glabā
 
-spēlētāja_vārds   str        spēlētāja nosaukums
-spēlētaja_minējums             
+spēlētāja_vārds |  str     |   spēlētāja nosaukums
+sākotnējais_hp  |  int     | sākotnējais HP daudzums
+atlikušais      |  int     | izrēķinātais atlikušais HP
+
+atlikusais_hp = sakotnejais_hp + (varona_limenis / 2) - 10
+
+sakotnejais_hp nāk no input un atlikušais_hp tiek izrēķināts.
+                                  kods
+1. 10; 15 = 10                      10
+2. 30; 50 = 45                      45
+3. 100;1000 = 590                  590
+
+Formulu ir vērts pārbaidīt, lai pārliecinātos vai kods strādā.
